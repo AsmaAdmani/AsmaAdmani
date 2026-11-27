@@ -10,7 +10,7 @@ I enjoy problem-solving, learning how technology works and applying new concepts
 
 ### Technical Skills & Experience
 
-- **Programming:** Python (Code First Girls)
+- **Programming:** Python
 - **Databases:** SQL, MySQL
 - **Database Tools:** MySQL Workbench
 - **Programming Fundamentals:** Introductory Java
