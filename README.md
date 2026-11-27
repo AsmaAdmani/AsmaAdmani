@@ -1,34 +1,45 @@
-# Hi, I'm Asma!
+# Hi, I'm Asma! 👋
 
-### Aspiring Software Developer | Student
+### Aspiring Software & Data Professional | Access to HE Computer Science & Mathematics Student
 
-I'm a student with a growing interest in software development, programming and technology. I'm currently building my knowledge and practical skills through coursework, independent learning and hands-on projects.
+I'm developing my technical skills across programming, software development, databases and mathematics as I work towards a career in technology.
 
-I enjoy learning how things work, solving problems and applying new concepts through practical work. I'm using GitHub to document my progress, showcase my projects and continue developing as a programmer.
+Currently studying an Access to HE Diploma in Computer Science and Mathematics, alongside independent learning, courses and practical exercises.
+
+I enjoy problem-solving, learning how technology works and applying new concepts through hands-on practice.
 
 ### Technical Skills & Experience
 
+- **Programming:** Python (Code First Girls)
 - **Databases:** SQL, MySQL
 - **Database Tools:** MySQL Workbench
+- **Programming Fundamentals:** Introductory Java
 
-### Areas of Learning & Development
+### Currently Learning & Developing
 
-- Python
+- Python programming
 - JavaScript
 - HTML & CSS
+- Software development
+- Mathematics, statistics & data analysis
 - Full-stack development
-- Programming fundamentals and problem-solving
 
-### Projects & Development
+### Certifications & Learning
 
-I'm working towards building a portfolio of projects that demonstrate my growing technical knowledge, problem-solving abilities and practical development skills.
+- Code First Girls – Python
+- Code First Girls - Introductory Java certificate
+- Code First Girls - Introductory Date & SQL certificate
 
-This portfolio will grow as I learn new technologies and take on more challenging projects.
+### Projects & Practical Learning
+
+I'm working towards developing practical projects to apply what I'm learning, strengthen my problem-solving skills and build a portfolio of work.
+
+I use GitHub to document my learning, share projects and track my development as I explore different areas of technology.
 
 ### My Goals
 
-To develop a strong foundation in software engineering, gain practical experience and continue learning new technologies while working towards a career in the tech industry.
+To build a strong technical foundation across software development and data, gain practical experience and work towards a career in the technology industry.
 
 ---
 
-Thanks for visiting my profile!
+Thanks for visiting my profile! 😊
